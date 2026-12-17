@@ -1,0 +1,20 @@
+# Ignore test files, cache and binaries
+
+dist/
+build/
+bin/
+__pycache__/
+*.py[cod]
+*.spec
+config.json
+*.ase
+*.aseprite
+*.mp4
+*.png
+
+# Never ignore these:
+
+!.gitignore
+!README.md
+!INSTALL.md
+!.py
